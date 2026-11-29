@@ -192,7 +192,7 @@ Features are grouped by their general purpose rather than a specific release ver
 ### Advanced Features
 
 - [ ] **Wallpaper tagging** – Let users tag wallpapers by category and filter which ones appear.
-- [ ] **Multi-folder support** – Pull wallpapers from multiple directories.
+- [ ] **Default Wallpaper Support** – Include or do not include built in Lively Wallpapers.
 - [ ] **Weather-based wallpaper mode** – Wallpaper set by category based on weather and time. (User defines wallpapers for each category)
 - [ ] **Transition** – Show a certain animation or design when switching wallpapers.
 
