@@ -61,6 +61,10 @@ qt_add_qml_module(appgui
         qml/components/TopbarButton.qml
         qml/components/MonitorSpinBox.qml
         qml/components/InformationDialog.qml
+        qml/components/Dashboard.qml
+        qml/components/TopBar.qml
+        qml/components/DashboardButton.qml
+        qml/components/Widget.qml
     SOURCES
     	src/configSettings.h
         src/configSettings.cpp
@@ -70,9 +74,7 @@ qt_add_qml_module(appgui
 	src/managers/fileManager.cpp
         src/globals.h 
 	src/globals.cpp
-        QML_FILES qml/components/Dashboard.qml
-        QML_FILES qml/components/TopBar.qml
-        QML_FILES qml/components/DashboardButton.qml
+        QML_FILES qml/components/Section.qml
 )
 
 set_target_properties(appgui PROPERTIES

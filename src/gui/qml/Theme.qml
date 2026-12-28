@@ -1,11 +1,10 @@
-pragma ComponentBehavior: Bound
-
 pragma Singleton
 import QtQuick
 
 Item {
     id: root
     property bool isDarkMode: configSettings.getSetting(ConfigSettings.DarkMode)
+    property string page: "home"
 
     readonly property Fonts fonts: Fonts {}
     readonly property ColorPalette colorPalette: ColorPalette {}
@@ -17,6 +16,8 @@ Item {
         property string comingSoon: "qrc:/resources/fonts/SpaceGrotesk-Regular.ttf"
         property string main: "qrc:/resources/fonts/Nunito-Regular.ttf"
         property string roboto: "qrc:/resources/fonts/Roboto-Regular.ttf"
+        property string section: "qrc:/resources/fonts/SplineSans-Regular.ttf"
+        property string sectionColor: "#8A8C8D"
     }
 
     component ColorPalette: QtObject {
@@ -29,11 +30,17 @@ Item {
 
         readonly property color background: _activeSource.background
         readonly property color widget: _activeSource.widget
-        readonly property color dashboard: _activeSource.dashboard
+        readonly property color accent: "#686BFF"
         readonly property color text: _activeSource.text
+        readonly property Dashboard dashboard: _activeSource.dashboard
         readonly property LightSwitch lightSwitch: _activeSource.lightSwitch
         readonly property Button button: _activeSource.button
-        readonly property SettingsButton settingsButton: _activeSource.settingsButton
+        readonly property DashboardButton dashboardButton: _activeSource.dashboardButton
+        readonly property CloseButton closeButton: CloseButton {
+            normal: "#FFFFFF"
+            hover: "#E34139"
+            pressed: "#C7645F"
+        }
         readonly property Popup popup: _activeSource.popup
         readonly property SpinBox spinBox: _activeSource.spinBox
     }
@@ -110,11 +117,16 @@ Item {
         property color border
     }
 
-    component SettingsButton: QtObject {
+    component CloseButton: QtObject {
         property color normal
         property color hover
         property color pressed
-        property color border
+    }
+
+    component DashboardButton: QtObject {
+        property color normal
+        property color hover
+        property color pressed
     }
 
     component Popup: QtObject {
@@ -136,13 +148,13 @@ Item {
     component LightColors: QtObject {
         id: lightColors
 
-        readonly property color background: "#FAFAFC"
+        readonly property color background: "#F4F4F4"
         readonly property color widget: "#FBFBFB"
         readonly property color text: "#333333"
 
         readonly property Dashboard dashboard: Dashboard {
             background: "#FFFFFF"
-            divider: "#E4E6E7"
+            divider: "#EDEFF0"
             sectionText: "#000073"
         }
 
@@ -152,17 +164,16 @@ Item {
         }
 
         readonly property Button button: Button {
-            normal: "#E0E0E0"
-            hover: "#CCCCCC"
-            pressed: "#AAAAAA"
+            normal: "#FFFFFF"
+            hover: "#E0E4E6"
+            pressed: "#C6CCD0"
             border: "#DDDDDD"
         }
 
-        readonly property SettingsButton settingsButton: SettingsButton {
-            normal: "#F5F5F5"
-            hover: "#E0E0E0"
-            pressed: "#D5D5D5"
-            border: "#DDDDDD"
+        readonly property DashboardButton dashboardButton: DashboardButton {
+            normal: "#FFFFFF"
+            hover: "#E6E6FF"
+            pressed: "#E6E6FF"
         }
 
         readonly property Popup popup: Popup {
@@ -207,11 +218,10 @@ Item {
             border:  "#555555"
         }
 
-        readonly property SettingsButton settingsButton: SettingsButton {
-            normal:  "#2A2A2A"
-            hover:   "#3A3A3A"
-            pressed: "#1A1A1A"
-            border:  "#555555"
+        readonly property DashboardButton dashboardButton: DashboardButton {
+            normal: "#FFFFFF"
+            hover: "green"
+            pressed: "#F1F2FF"
         }
 
         readonly property Popup popup: Popup {

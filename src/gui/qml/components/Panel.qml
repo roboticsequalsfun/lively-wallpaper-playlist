@@ -4,11 +4,9 @@ import QtQuick.Layouts
 
 Item {
     property string labelText : "Panel. A panel. That's what I am."
-    Layout.fillHeight: true
-    Layout.maximumHeight: 100
-
+    Layout.preferredHeight: 80
     Layout.fillWidth: true
-    height: 65
+    Layout.margins: 10
 
     default property alias contentData: panel.data
 
@@ -25,17 +23,17 @@ Item {
 
         Rectangle {
             anchors.centerIn: parent
-            height: 60
+            anchors.fill: parent
             width: parent.width - 10
             color: Theme.colorPalette.panel
-            radius: 5
+            radius: 8
         }
 
         Label {
             id: label
             text: labelText
             color: Theme.colorPalette.text
-            font.pixelSize: 15
+            font.pixelSize: 20
             font.family: Theme.fonts.roboto
 
             anchors {

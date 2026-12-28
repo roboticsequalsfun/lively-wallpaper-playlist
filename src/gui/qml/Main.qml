@@ -8,17 +8,13 @@ import "pages"
 ApplicationWindow {
     id: window
     width: 890
-    height: 635
-    maximumHeight: 635
-    maximumWidth: 890
-    minimumHeight: 635
+    height: 615
+    minimumHeight: 615
+    maximumHeight: 615
     minimumWidth: 890
-    visible: true
+    maximumWidth: 890
+    visible: false
     title: qsTr("Lively Playlist")
-
-    WindowAgent {
-        id: windowAgent
-    }
 
     ColumnLayout {
         anchors.fill: parent
@@ -28,9 +24,6 @@ ApplicationWindow {
             id: topBar
 
             Layout.fillWidth: true
-            Layout.minimumHeight: 36
-            Layout.maximumHeight: 36
-            Layout.alignment: Qt.AlignTop
         }
 
         Rectangle {
@@ -42,6 +35,7 @@ ApplicationWindow {
 
         RowLayout {
             Layout.fillWidth: true
+            Layout.fillHeight: true
             spacing: 0
 
             Dashboard {
@@ -49,7 +43,6 @@ ApplicationWindow {
                 loader: pages
 
                 Layout.fillHeight: true
-                Layout.preferredWidth: 180
             }
 
             Rectangle {
@@ -62,6 +55,10 @@ ApplicationWindow {
             Item {
                 Layout.fillHeight: true
                 Layout.fillWidth: true
+
+                Component.onCompleted: {
+                    console.log("Width:", width, "Height:", height)
+                }
 
                 Rectangle {
                     anchors.fill: parent
@@ -77,6 +74,10 @@ ApplicationWindow {
         }
     }
 
+    WindowAgent {
+        id: windowAgent
+    }
+
     Component.onCompleted: {
         windowAgent.setup(window)
         windowAgent.setTitleBar(topBar)
@@ -84,5 +85,7 @@ ApplicationWindow {
         // Ensure interactive items inside the title bar can still receive clicks
         windowAgent.setHitTestVisible(topBar.minButton, true)
         windowAgent.setHitTestVisible(topBar.closeButton, true)
+
+        window.visible = true
     }
 }

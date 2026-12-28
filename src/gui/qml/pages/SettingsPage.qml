@@ -121,6 +121,8 @@ Item {
                 }
             }
         }
+
+        Item { Layout.fillHeight: true }
     }
 
     Item {

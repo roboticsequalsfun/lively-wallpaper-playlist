@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls
+import "../"
 
 Button {
     property string labelText: "I'm a button, man!"
@@ -14,13 +15,13 @@ Button {
         anchors.fill: parent
 
         color: button.pressed
-               ? Theme.colorPalette.settingsButton.pressed
+               ? Theme.colorPalette.button.pressed
                : button.hovered
-                 ? Theme.colorPalette.settingsButton.hover
-                 : Theme.colorPalette.settingsButton.normal
+                 ? Theme.colorPalette.button.hover
+                 : Theme.colorPalette.button.normal
 
         border.width: button.border
-        border.color: Theme.colorPalette.settingsButton.border
+        border.color: Theme.colorPalette.button.border
     }
 
     Text {

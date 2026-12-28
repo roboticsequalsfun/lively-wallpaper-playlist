@@ -14,7 +14,6 @@
         <file>resources/images/gearBlack.png</file>
         <file>resources/images/gearWhite.png</file>
         <file>resources/images/homeBlack.png</file>
-        <file>resources/images/logo.ico</file>
         <file>resources/images/homeWhite.png</file>
         <file>resources/images/minusBlack.png</file>
         <file>resources/images/moonBlack.png</file>
@@ -26,5 +25,7 @@
         <file>resources/images/settingsWhite.png</file>
         <file>resources/images/sunBlack.png</file>
         <file>resources/images/sunWhite.png</file>
+        <file>resources/images/logo.ico</file>
+        <file>resources/fonts/SplineSans-Regular.ttf</file>
     </qresource>
 </RCC>

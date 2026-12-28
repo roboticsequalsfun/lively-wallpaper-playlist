@@ -5,6 +5,7 @@ import "../pages"
 import "../"
 
 Rectangle {
+    Layout.preferredWidth: 160
     property Loader loader
     color: Theme.colorPalette.dashboard.background
 
@@ -13,10 +14,24 @@ Rectangle {
         anchors.fill: parent
         spacing: 5
 
+        Image {
+            Layout.preferredWidth: 80
+            Layout.preferredHeight: 80
+            Layout.alignment: Qt.AlignHCenter
+            Layout.topMargin: 15
+
+            source: Theme.images.logo
+            currentFrame: frameCount > 0 ? frameCount - 1 : 0
+        }
+
+        Section {
+            text: "OVERVIEW"
+            Layout.topMargin: 10
+        }
+
         DashboardButton {
             labelText: "Home"
             Layout.fillWidth: true
-            Layout.topMargin: 15
 
             Image {
                 source: Theme.images.home
@@ -59,6 +74,10 @@ Rectangle {
             }
         }
 
+        Section {
+            text: "PREFERENCES"
+        }
+
         DashboardButton {
             labelText: "Settings"
 
@@ -75,7 +94,11 @@ Rectangle {
 
         Item {
             Layout.fillHeight: true
-            Layout.fillWidth: true
+        }
+
+        Section {
+            text: "SUPPORT & INFO"
+            Layout.topMargin: 0
         }
 
         DashboardButton {
