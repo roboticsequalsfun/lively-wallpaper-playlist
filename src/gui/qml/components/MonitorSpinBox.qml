@@ -38,6 +38,11 @@ SpinBox {
             color: monitorSpinBox.value < monitorSpinBox.to ? Theme.colorPalette.spinBox.buttonEnabled : Theme.colorPalette.spinBox.buttonDisabled
             anchors.centerIn: parent
         }
+
+        HoverHandler {
+            id: hoverPlus
+            cursorShape: Qt.PointingHandCursor
+        }
     }
 
     down.indicator: Rectangle {
@@ -54,6 +59,11 @@ SpinBox {
             font.pixelSize: 16
             color: monitorSpinBox.value > monitorSpinBox.from ? Theme.colorPalette.spinBox.buttonEnabled : Theme.colorPalette.spinBox.buttonDisabled
             anchors.centerIn: parent
+        }
+
+        HoverHandler {
+            id: hoverMinus
+            cursorShape: Qt.PointingHandCursor
         }
     }
 

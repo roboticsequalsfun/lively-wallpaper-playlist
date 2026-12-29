@@ -48,6 +48,7 @@ Item {
                 MouseArea {
                     anchors.fill: parent
                     hoverEnabled: false
+                    cursorShape: Qt.PointingHandCursor
 
                     onClicked: {
                         timePicker.open()

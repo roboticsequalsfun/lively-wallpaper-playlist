@@ -11,7 +11,10 @@ Popup {
     modal: true
     focus: true
 
-    padding: 0
+    HoverHandler {
+        id: hover
+        cursorShape: Qt.PointingHandCursor
+    }
 
     background: Rectangle {
         color: Theme.colorPalette.popup.background

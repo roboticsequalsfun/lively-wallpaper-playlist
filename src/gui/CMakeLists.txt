@@ -13,6 +13,7 @@ set(QWindowKit_DIR
 )
 
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Quick QuickControls2)
+find_package(Qt6 REQUIRED COMPONENTS Quick QuickControls2)
 find_package(QWindowKit REQUIRED COMPONENTS Quick)
 
 qt_standard_project_setup(REQUIRES 6.10)
@@ -65,6 +66,7 @@ qt_add_qml_module(appgui
         qml/components/TopBar.qml
         qml/components/DashboardButton.qml
         qml/components/Widget.qml
+        qml/components/EditHome.qml
     SOURCES
     	src/configSettings.h
         src/configSettings.cpp

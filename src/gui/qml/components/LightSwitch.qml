@@ -50,6 +50,7 @@ Item {
         width: 60
         height: 30
         hoverEnabled: false
+        cursorShape: Qt.PointingHandCursor
 
         onClicked: {
             Theme.isDarkMode ? moveLeft.start() : moveRight.start()

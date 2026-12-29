@@ -56,10 +56,6 @@ ApplicationWindow {
                 Layout.fillHeight: true
                 Layout.fillWidth: true
 
-                Component.onCompleted: {
-                    console.log("Width:", width, "Height:", height)
-                }
-
                 Rectangle {
                     anchors.fill: parent
                     color: Theme.colorPalette.background

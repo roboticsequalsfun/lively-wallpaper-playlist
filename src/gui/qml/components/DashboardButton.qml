@@ -50,4 +50,9 @@ Button {
             font.family: Theme.fonts.main
         }
     }
+
+    HoverHandler {
+        id: hover
+        cursorShape: Qt.PointingHandCursor
+    }
 }

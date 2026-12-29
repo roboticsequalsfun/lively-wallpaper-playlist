@@ -31,4 +31,9 @@ Button {
         font.pixelSize: 15
         font.family: Theme.fonts.main
     }
+
+    HoverHandler {
+        id: hover
+        cursorShape: Qt.PointingHandCursor
+    }
 }

@@ -45,4 +45,9 @@ Button {
         height: 25
         width: 25
     }
+
+    HoverHandler {
+        id: hover
+        cursorShape: Qt.PointingHandCursor
+    }
 }
