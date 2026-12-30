@@ -7,7 +7,7 @@ Since this is a side project, and I'm still a junior developer, progress can som
 
 But more people = more fast! So any contributions are welcome... okay, **needed**.
 
-_But Robo! I have a completely different skill set than what this project requires! I can't help!_
+_But Liz! I have a completely different skill set than what this project requires! I can't help!_
 
 **WRONG!*
 
