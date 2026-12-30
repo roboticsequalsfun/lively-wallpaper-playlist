@@ -219,6 +219,8 @@ If you try this project, I'd love to hear what you think.
 - 💡 **Have an idea?** Suggest a feature.
 - ⭐ **Like the project?** Consider starring it.
 
+More details can be found at [Contributing](CONTRIBUTING.md)
+
 ---
 
 **Thanks for checking out Lively Wallpaper Playlist!**
