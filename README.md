@@ -7,6 +7,7 @@ A lightweight utility that automatically cycles through your saved Lively wallpa
 ## Table of Contents
 
 - [Overview](#overview)
+- [About Me](#about-me)
 - [Features](#features)
 - [Requirements](#requirements)
 - [Installation](#installation)
@@ -28,6 +29,18 @@ A lightweight utility that automatically cycles through your saved Lively wallpa
 Lively Wallpaper Playlist automatically shuffles wallpapers from your Lively Wallpaper library, assigning random wallpapers to your monitors at a configurable interval.
 
 The application runs in the system tray and supports multiple monitors, automatic configuration updates, and logging.
+
+---
+
+## About Me
+
+Heyo! I'm roboticsequalsfun, the person behind the project you're looking at right now, but you can call me Liz!
+
+I'm a junior coder with an interest in pretty much anything you can name. Coding is what drives me, though! I'm also genderfluid, and while I'm _technically_ male, I don't really let that define me. I primarily identify as female, but I'm non-binary at heart.
+
+As for pronouns, I'm comfortable with pretty much any, though she/her is preferred!
+
+Anyway, I hope you enjoy this little project I've built. Thanks for stopping by!
 
 ---
 
